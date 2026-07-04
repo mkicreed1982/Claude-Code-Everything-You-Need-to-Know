@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Forge — AI Agent Builder’s Guide</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Top bar -->
+    <header class="topbar">
+      <button class="brand" id="brandBtn" title="Home">
+        <span class="brand-mark">⬡</span>
+        <span class="brand-name">Agent Forge</span>
+        <span class="brand-sub">AI Agent Builder’s Guide</span>
+      </button>
+      <nav class="topnav">
+        <button class="navlink" data-nav="home">Home</button>
+        <button class="navlink" data-nav="quiz">Find my approach</button>
+        <button class="navlink" data-nav="types">Agent types</button>
+        <button class="navlink" data-nav="compare">Compare</button>
+      </nav>
+      <div class="topbar-actions">
+        <button id="themeToggle" class="icon-btn" title="Toggle light/dark theme">🌙</button>
+      </div>
+    </header>
+
+    <!-- Views are rendered into this container by app.js -->
+    <main id="view" class="view"></main>
+
+    <footer class="footer">
+      <span>Agent Forge · a local desktop guide to building automations &amp; AI agents · progress is saved on this device</span>
+      <button class="linklike" id="resetProgress">Reset all progress</button>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
